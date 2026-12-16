@@ -24,8 +24,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=a9714b&color_dots=e8e0d0,b9d3b4,7fb28a,3e7a52,1e4d32
+            dist/github-contribution-grid-snake-dark.svg?color_snake=d08c5b&color_dots=15231b,24412f,2f6b46,3f8f5c,6fc088
 
       - name: Publish contribution snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
