@@ -30,13 +30,13 @@ status    open to software and AI engineering roles
 
 <div align="center">
 
-<img src="./assets/case-tracker.svg" alt="Case 001, Tracker Autopsy. Voice command path: wake word, Whisper, intent router, BLE write, tag. Listen path: tag adverts, WinRT listener, timing decoder, alarm logic, memory." width="100%">
+<img src="./assets/case-tracker.svg" alt="Case 001, Tracker Autopsy. Reverse-engineering my own BLE tag and ringing it by voice." width="100%">
 <br>
-<a href="https://repolens-mkn8.onrender.com"><img src="./assets/case-repolens.svg" alt="Case 002, RepoLens. Browser UI to FastAPI to repo scanner to Groq LLM to onboarding guide, streamed back over WebSocket." width="100%"></a>
+<a href="https://repolens-mkn8.onrender.com"><img src="./assets/case-repolens.svg" alt="Case 002, RepoLens. Scans a repository and writes an onboarding guide." width="100%"></a>
 <br>
-<a href="https://github.com/Inam-kakar/plasma-trace"><img src="./assets/case-plasma.svg" alt="Case 003, Plasma-Trace. A human and an AI agent drive one shared code path into a plasma-wake model and a chart." width="100%"></a>
+<a href="https://github.com/Inam-kakar/plasma-trace"><img src="./assets/case-plasma.svg" alt="Case 003, Plasma-Trace. A debris-detectability instrument a human and an agent operate identically." width="100%"></a>
 <br>
-<a href="https://inam-s-athena-ai-studio.vercel.app"><img src="./assets/case-athena.svg" alt="Case 004, Athena AI Studio. Compose, integrate, deploy guide, live app." width="100%"></a>
+<a href="https://inam-s-athena-ai-studio.vercel.app"><img src="./assets/case-athena.svg" alt="Case 004, Athena AI Studio. A studio for building and shipping agentic projects." width="100%"></a>
 
 </div>
 
